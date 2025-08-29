@@ -1,4 +1,5 @@
-#📝 Mini GPT-3 Style LM on TinyStories Dataset  
+# 📝 Mini GPT-3 Style LM on TinyStories Dataset
+
 💡 **Project Overview**
 
 I built a complete 22M-parameter GPT-3 style Transformer language model with:
