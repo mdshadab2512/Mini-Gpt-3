@@ -1,0 +1,13 @@
+{
+  "vocab_size": 10000,
+  "d_model": 512,
+  "d_ff": 1344,
+  "num_heads": 16,
+  "num_layers": 4,
+  "context_length": 256,
+  "rope_theta": 10000.0,
+  "special_tokens": [
+    "<|endoftext|>",
+    "<|pad|>"
+  ]
+}
