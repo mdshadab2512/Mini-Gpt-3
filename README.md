@@ -1,4 +1,4 @@
-# 📝 Mini GPT-3 Style LM on TinyStories Dataset
+# 📝 Mini-GPT-3:22.7M Parameter Transformer for Large-Scale Coherent Story Generation Across Diverse Prompts
 
 💡 **Project Overview**
 
